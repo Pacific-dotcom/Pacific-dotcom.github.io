@@ -1,87 +1,161 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prashant Khanal | Cybersecurity</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #0b1120;
-            color: white;
-            text-align: center;
-        }
-        header {
-            padding: 25px;
-            background: #111827;
-        }
-        nav a {
-            color: #60a5fa;
-            margin: 12px;
-            text-decoration: none;
-        }
-        main {
-            padding: 100px 20px;
-        }
-        h1 { font-size: 45px; }
-        h2 { color: #60a5fa; }
-        p {
-            color: #cbd5e1;
-            line-height: 1.8;
-        }
-        .button {
-            display: inline-block;
-            padding: 12px 24px;
-            background: #2563eb;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-        }
-        footer {
-            padding: 25px;
-            color: #94a3b8;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For my Sunflower 🌻</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#fff4c9; --sun:#f6b800; --deep:#c77d00; --leaf:#4f7a2c; --ink:#4a2f12; --rose:#e5566d;
+  --card:#fffdf4;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{
+  font-family:'Caveat',cursive; color:var(--ink);
+  background:radial-gradient(circle at 50% 0%,#fff9dc,var(--sky) 60%,#ffe58a);
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden; padding:16px;
+}
+.card{
+  position:relative; z-index:2; width:min(560px,100%); max-height:96vh; overflow:auto;
+  background:var(--card); border-radius:28px; padding:34px 28px 30px; text-align:center;
+  box-shadow:0 18px 50px rgba(199,125,0,.28);
+}
+.flower{font-size:64px; display:inline-block; animation:sway 3s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(10deg)}}
+h1{font-family:'Playfair Display',serif; font-weight:600; font-size:clamp(28px,6vw,40px); line-height:1.2; margin:10px 0 6px}
+.sub{font-size:26px; color:var(--deep)}
+.btns{display:flex; gap:18px; justify-content:center; align-items:center; margin-top:28px; min-height:64px}
+button{
+  font-family:'Caveat',cursive; font-weight:700; font-size:28px; border:0; cursor:pointer;
+  border-radius:999px; padding:10px 34px; transition:transform .15s;
+}
+button:focus-visible{outline:3px solid var(--ink); outline-offset:3px}
+#yes,#yes2{background:var(--sun); color:var(--ink); box-shadow:0 6px 0 var(--deep)}
+#yes:hover,#yes2:hover{transform:scale(1.1)}
+#no,#no2{background:#eadfc4; color:var(--ink); box-shadow:0 6px 0 #c9b98f}
+#no.run,#no2.run{position:fixed; z-index:50; transition:left .18s, top .18s}
+.hint{margin-top:16px; font-size:22px; color:var(--deep); min-height:28px}
+.hidden{display:none}
+.letter p{font-family:'Playfair Display',serif; font-style:italic; font-weight:500; font-size:clamp(16px,3.6vw,19px); line-height:1.75; text-align:left; margin:14px 0}
+.letter .sig{font-family:'Caveat',cursive; font-style:normal; font-size:30px; text-align:right; color:var(--deep)}
+.big{font-family:'Playfair Display',serif; font-size:clamp(26px,6vw,36px); margin:8px 0}
+.fall{position:fixed; top:-50px; z-index:1; pointer-events:none; animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(112vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.flower{animation:none}}
+</style>
 </head>
 <body>
 
-<header>
-    <h2>PK.</h2>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+<main class="card">
 
-<main id="home">
-    <p>HELLO WORLD! I'M</p>
-    <h1>Prashant Khanal</h1>
-    <h2>Cybersecurity & System Administrator</h2>
+  <!-- STEP 1: the question -->
+  <section id="ask">
+    <div class="flower">🌻</div>
+    <h1>Hey Sunflower,<br>I have a question for you…</h1>
+    <p class="sub">Will you be mine, forever? 💛</p>
+    <div class="btns">
+      <button id="yes">Yes 🥰</button>
+      <button id="no">No</button>
+    </div>
+    <p class="hint" id="hint"></p>
+  </section>
 
+  <!-- STEP 2: second question after YES -->
+  <section id="step2" class="hidden">
+    <div class="flower">💍</div>
+    <p class="big">Yaay!! 🥹 You said yes!</p>
+    <p class="sub">One more thing… will you let me hold your hand through every sunrise, for the rest of my life?</p>
+    <div class="btns">
+      <button id="yes2">Always 💖</button>
+      <button id="no2">Maybe</button>
+    </div>
+    <p class="hint" id="hint2"></p>
+  </section>
+
+  <!-- STEP 3: the letter -->
+  <section id="letter" class="hidden letter">
+    <div class="flower">🌻</div>
+    <p class="big">You just made me the happiest person alive 💛</p>
+
+    <!-- ✏️ EDIT THIS PARAGRAPH: make it yours (names, memories, inside jokes) -->
     <p>
-        Passionate about cybersecurity, networking,
-        system administration and information security.
+      Sunflower, a sunflower always turns its face toward the light, and from the day you walked into my life, you became mine. You are the warmth in my mornings, the calm in my storms, and the reason my smile comes so easily now. With you, even ordinary days feel golden.
     </p>
+    <p>
+      I don’t promise a perfect life, but I promise to choose you every single day: when it’s easy, when it’s hard, and when we’re simply laughing about nothing. I promise to listen, to grow with you, to protect your happiness like it’s my own, and to love you more with every sunrise.
+    </p>
+    <p>
+      You are my best friend, my home, and my favorite person in the whole world. Thank you for saying yes. I’m yours, always.
+    </p>
+    <p class="sig">Yours forever,<br>your husband 🤍</p>
+  </section>
 
-    <a href="#about" class="button">Explore More</a>
 </main>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>Welcome to my personal website. More about me coming soon!</p>
-</section>
+<script>
+const $ = id => document.getElementById(id);
+const hints = ["Nice try 😏","Too slow! 🏃","Oops, missed me!","Just say yes 🥺","Not happening 😜","Your finger is too slow 💛","Sunflower… please? 🌻","Pretty please? 🥹"];
 
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Let's connect professionally.</p>
-</section>
+// --- the runaway button ---
+function makeRunner(btn, hintEl){
+  let i = 0;
+  const flee = (e) => {
+    if(e && e.cancelable) e.preventDefault();
+    btn.classList.add('run');
+    const pad = 12, w = btn.offsetWidth, h = btn.offsetHeight;
+    const x = pad + Math.random() * (innerWidth - w - pad*2);
+    const y = pad + Math.random() * (innerHeight - h - pad*2);
+    btn.style.left = x + 'px';
+    btn.style.top = y + 'px';
+    hintEl.textContent = hints[i++ % hints.length];
+  };
+  // runs away before it can ever be clicked or tapped
+  ['mouseenter','mouseover','pointerdown','touchstart','focus'].forEach(ev => btn.addEventListener(ev, flee, {passive:false}));
+  btn.addEventListener('click', e => { e.preventDefault(); flee(); });
+  // also flee when the cursor gets close
+  document.addEventListener('mousemove', e => {
+    const r = btn.getBoundingClientRect();
+    const dx = e.clientX - (r.left + r.width/2), dy = e.clientY - (r.top + r.height/2);
+    if(Math.hypot(dx,dy) < 90) flee();
+  });
+}
+makeRunner($('no'), $('hint'));
+makeRunner($('no2'), $('hint2'));
 
-<footer>
-    © 2026 Prashant Khanal. All rights reserved.
-</footer>
+// --- falling flowers / hearts ---
+function rain(emojis, count){
+  for(let n=0;n<count;n++){
+    const s = document.createElement('div');
+    s.className = 'fall';
+    s.textContent = emojis[Math.floor(Math.random()*emojis.length)];
+    s.style.left = Math.random()*100 + 'vw';
+    s.style.fontSize = (20 + Math.random()*28) + 'px';
+    s.style.animationDuration = (3 + Math.random()*4) + 's';
+    s.style.animationDelay = (Math.random()*2) + 's';
+    document.body.appendChild(s);
+    setTimeout(()=>s.remove(), 9500);
+  }
+}
 
+// --- flow ---
+$('yes').addEventListener('click', () => {
+  $('no').classList.add('hidden');
+  $('ask').classList.add('hidden');
+  $('step2').classList.remove('hidden');
+  rain(['🌻','💛','✨'], 30);
+});
+$('yes2').addEventListener('click', () => {
+  $('no2').classList.add('hidden');
+  $('step2').classList.add('hidden');
+  $('letter').classList.remove('hidden');
+  document.body.style.overflow = 'auto';
+  rain(['🌻','💖','🌼','💍','✨'], 60);
+});
+</script>
 </body>
 </html>
