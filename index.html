@@ -1,161 +1,92 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>For my Sunflower 🌻</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prashant Khanal | System Administrator and Cybersecurity</title>
+<meta name="description" content="Portfolio of Prashant Khanal, System Administrator and cybersecurity enthusiast.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <style>
-:root{
-  --sky:#fff4c9; --sun:#f6b800; --deep:#c77d00; --leaf:#4f7a2c; --ink:#4a2f12; --rose:#e5566d;
-  --card:#fffdf4;
-}
-*{box-sizing:border-box;margin:0}
-html,body{height:100%}
-body{
-  font-family:'Caveat',cursive; color:var(--ink);
-  background:radial-gradient(circle at 50% 0%,#fff9dc,var(--sky) 60%,#ffe58a);
-  display:flex;align-items:center;justify-content:center;
-  overflow:hidden; padding:16px;
-}
-.card{
-  position:relative; z-index:2; width:min(560px,100%); max-height:96vh; overflow:auto;
-  background:var(--card); border-radius:28px; padding:34px 28px 30px; text-align:center;
-  box-shadow:0 18px 50px rgba(199,125,0,.28);
-}
-.flower{font-size:64px; display:inline-block; animation:sway 3s ease-in-out infinite}
-@keyframes sway{50%{transform:rotate(10deg)}}
-h1{font-family:'Playfair Display',serif; font-weight:600; font-size:clamp(28px,6vw,40px); line-height:1.2; margin:10px 0 6px}
-.sub{font-size:26px; color:var(--deep)}
-.btns{display:flex; gap:18px; justify-content:center; align-items:center; margin-top:28px; min-height:64px}
-button{
-  font-family:'Caveat',cursive; font-weight:700; font-size:28px; border:0; cursor:pointer;
-  border-radius:999px; padding:10px 34px; transition:transform .15s;
-}
-button:focus-visible{outline:3px solid var(--ink); outline-offset:3px}
-#yes,#yes2{background:var(--sun); color:var(--ink); box-shadow:0 6px 0 var(--deep)}
-#yes:hover,#yes2:hover{transform:scale(1.1)}
-#no,#no2{background:#eadfc4; color:var(--ink); box-shadow:0 6px 0 #c9b98f}
-#no.run,#no2.run{position:fixed; z-index:50; transition:left .18s, top .18s}
-.hint{margin-top:16px; font-size:22px; color:var(--deep); min-height:28px}
-.hidden{display:none}
-.letter p{font-family:'Playfair Display',serif; font-style:italic; font-weight:500; font-size:clamp(16px,3.6vw,19px); line-height:1.75; text-align:left; margin:14px 0}
-.letter .sig{font-family:'Caveat',cursive; font-style:normal; font-size:30px; text-align:right; color:var(--deep)}
-.big{font-family:'Playfair Display',serif; font-size:clamp(26px,6vw,36px); margin:8px 0}
-.fall{position:fixed; top:-50px; z-index:1; pointer-events:none; animation:fall linear forwards}
-@keyframes fall{to{transform:translateY(112vh) rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.flower{animation:none}}
-</style>
-</head>
-<body>
+:root{--bg:#eef3fb;--panel:#fff;--ink:#14171c;--mute:#565e6b;--line:#cfdaee;--acc:#1d4ed8;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#070b1a;--panel:#101830;--ink:#eceef2;--mute:#9aa2ae;--line:#26335c;--acc:#38bdf8;--on:#04121f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#070b1a;--panel:#101830;--ink:#eceef2;--mute:#9aa2ae;--line:#26335c;--acc:#38bdf8;--on:#04121f;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Space Grotesk',system-ui,sans-serif}
+main,nav{max-width:960px;margin:auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:18px;padding-top:16px}a{color:var(--acc)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;padding:48px 0;align-items:center}
+h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1.05;margin:16px 0 8px}h2{margin:56px 0 16px}h3{margin:0}
+p{max-width:68ch}.mute{color:var(--mute)}
+.term{background:#050816;color:#d6ecff;border:1px solid var(--line);border-radius:10px;padding:16px;font:13px/1.6 'IBM Plex Mono',monospace}
+pre{white-space:pre-wrap;min-height:170px;margin:0 0 12px;font:inherit}
+button{font:inherit;cursor:pointer;background:transparent;color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 12px}
+button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;margin-top:12px}
+.time{border-left:3px solid var(--acc);padding-left:20px}
+ul.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.chips li{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:6px 14px}
+.cert{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:10px 0}.cert span:last-child{text-align:right;color:var(--mute)}
+footer{padding:56px 0 40px}
+body{background:radial-gradient(circle at 10% 10%,#38bdf833,transparent 40%),radial-gradient(circle at 90% 40%,#8b5cf633,transparent 45%),var(--bg);background-attachment:fixed}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.45}
+.map{width:100%;height:auto;display:block}.map rect{fill:var(--panel);stroke:var(--acc);stroke-width:2}.map text{fill:var(--ink);font-size:15px;text-anchor:middle}
+.map path{fill:none;stroke:var(--acc);stroke-width:2;stroke-dasharray:6 8;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+@media(prefers-reduced-motion:reduce){.map path{animation:none}}
+nav a{text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 12px}
+nav a:hover{border-color:var(--acc);color:var(--acc)}
+h2{border-left:5px solid var(--acc);padding-left:12px}
+button{font-weight:500;padding:9px 18px;background:var(--panel);border-bottom:3px solid var(--line);transition:transform .1s,border-color .15s}
+button:hover{border-color:var(--acc);transform:translateY(-2px)}
+button:active{transform:translateY(1px)}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);box-shadow:0 4px 14px #2563eb55}
+.term{border-top:4px solid var(--acc)}.term button{background:#101830;color:#eceef2;border-color:#3a404b}.term button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.cta{display:inline-block;background:var(--acc);color:var(--on);text-decoration:none;font-weight:700;padding:12px 22px;border-radius:6px;margin-right:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body><canvas id="net" aria-hidden="true"></canvas>
+<nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#isms">ISMS</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></nav>
+<main>
+<div class="hero"><div><h1>Prashant Khanal</h1><p>System Administrator and cybersecurity enthusiast in Kathmandu, Nepal. Securing networks and systems, and always learning.</p><a class="cta" href="#experience">View experience</a> <a class="cta" href="#contact">Contact me</a></div>
+<div class="term"><pre id="out" aria-live="polite"></pre><div class="row" id="cmds"></div></div></div>
 
-<main class="card">
+<h2>How a defended network fits together</h2><div class="box"><svg class="map" viewBox="0 0 660 224" role="img" aria-label="Internet to firewall to core switch, which connects servers, users and SIEM monitoring"><path d="M140 112H180M310 112H350M480 112H520M480 112L520 42M480 112L520 182"/><rect x="10" y="90" width="130" height="44" rx="8"/><text x="75" y="117">Internet</text><rect x="180" y="90" width="130" height="44" rx="8"/><text x="245" y="117">Firewall</text><rect x="350" y="90" width="130" height="44" rx="8"/><text x="415" y="117">Core switch</text><rect x="520" y="20" width="130" height="44" rx="8"/><text x="585" y="47">Servers</text><rect x="520" y="90" width="130" height="44" rx="8"/><text x="585" y="117">Users</text><rect x="520" y="160" width="130" height="44" rx="8"/><text x="585" y="187">SIEM monitoring</text></svg></div>
 
-  <!-- STEP 1: the question -->
-  <section id="ask">
-    <div class="flower">🌻</div>
-    <h1>Hey Sunflower,<br>I have a question for you…</h1>
-    <p class="sub">Will you be mine, forever? 💛</p>
-    <div class="btns">
-      <button id="yes">Yes 🥰</button>
-      <button id="no">No</button>
-    </div>
-    <p class="hint" id="hint"></p>
-  </section>
+<h2 id="about">About</h2>
+<p>Cybersecurity enthusiast and System Administrator focused on protecting and optimizing critical systems. Experienced in network security, firewall configuration, system hardening, and infrastructure management. Passionate about identifying vulnerabilities, monitoring networks, and staying ahead of emerging cyber threats through continuous learning and hands-on practice.</p>
 
-  <!-- STEP 2: second question after YES -->
-  <section id="step2" class="hidden">
-    <div class="flower">💍</div>
-    <p class="big">Yaay!! 🥹 You said yes!</p>
-    <p class="sub">One more thing… will you let me hold your hand through every sunrise, for the rest of my life?</p>
-    <div class="btns">
-      <button id="yes2">Always 💖</button>
-      <button id="no2">Maybe</button>
-    </div>
-    <p class="hint" id="hint2"></p>
-  </section>
+<h2 id="experience">Experience</h2>
+<div class="time"><h3>Associate System Administrator</h3><div class="mute">AMNIL Technologies Pvt. Ltd., full-time, Jul 2024 to present</div><p>Firewall management and system monitoring.</p>
+<h3>ICT Intern</h3><div class="mute">AMNIL Technologies Pvt. Ltd., Mar 2024 to Jul 2024</div><p>IT asset management and SIEM tool usage.</p></div>
+<h2>Education</h2><h3>Bachelor of Computer Science (Cyber Security and Network Technology)</h3><div class="mute">Lincoln University College</div>
 
-  <!-- STEP 3: the letter -->
-  <section id="letter" class="hidden letter">
-    <div class="flower">🌻</div>
-    <p class="big">You just made me the happiest person alive 💛</p>
+<h2 id="skills">Skills</h2><div class="row" id="stabs"></div><ul class="chips" id="slist"></ul>
 
-    <!-- ✏️ EDIT THIS PARAGRAPH: make it yours (names, memories, inside jokes) -->
-    <p>
-      Sunflower, a sunflower always turns its face toward the light, and from the day you walked into my life, you became mine. You are the warmth in my mornings, the calm in my storms, and the reason my smile comes so easily now. With you, even ordinary days feel golden.
-    </p>
-    <p>
-      I don’t promise a perfect life, but I promise to choose you every single day: when it’s easy, when it’s hard, and when we’re simply laughing about nothing. I promise to listen, to grow with you, to protect your happiness like it’s my own, and to love you more with every sunrise.
-    </p>
-    <p>
-      You are my best friend, my home, and my favorite person in the whole world. Thank you for saying yes. I’m yours, always.
-    </p>
-    <p class="sig">Yours forever,<br>your husband 🤍</p>
-  </section>
+<h2 id="isms">Information security management (ISMS)</h2>
+<p>How I approach an ISO/IEC 27001 ISMS: a continuous Plan, Do, Check, Act cycle.</p>
+<div class="row" id="ptabs"></div><div class="box" id="pbox" aria-live="polite"></div>
+<p>ISO/IEC 27001:2022 Annex A has 93 controls in four themes: organizational (37), people (8), physical (14) and technological (34).</p>
 
+<h2 id="certs">Certifications and courses</h2><div class="row" id="ctabs"></div><div id="clist"></div>
+
+<footer id="contact"><h2>Contact</h2><p>For roles, projects or security conversations, message me on <a href="https://www.linkedin.com/in/prashant-khanal-668486301/" target="_blank" rel="noopener">LinkedIn</a>. Credentials can be verified there.</p></footer>
 </main>
-
 <script>
-const $ = id => document.getElementById(id);
-const hints = ["Nice try 😏","Too slow! 🏃","Oops, missed me!","Just say yes 🥺","Not happening 😜","Your finger is too slow 💛","Sunflower… please? 🌻","Pretty please? 🥹"];
-
-// --- the runaway button ---
-function makeRunner(btn, hintEl){
-  let i = 0;
-  const flee = (e) => {
-    if(e && e.cancelable) e.preventDefault();
-    btn.classList.add('run');
-    const pad = 12, w = btn.offsetWidth, h = btn.offsetHeight;
-    const x = pad + Math.random() * (innerWidth - w - pad*2);
-    const y = pad + Math.random() * (innerHeight - h - pad*2);
-    btn.style.left = x + 'px';
-    btn.style.top = y + 'px';
-    hintEl.textContent = hints[i++ % hints.length];
-  };
-  // runs away before it can ever be clicked or tapped
-  ['mouseenter','mouseover','pointerdown','touchstart','focus'].forEach(ev => btn.addEventListener(ev, flee, {passive:false}));
-  btn.addEventListener('click', e => { e.preventDefault(); flee(); });
-  // also flee when the cursor gets close
-  document.addEventListener('mousemove', e => {
-    const r = btn.getBoundingClientRect();
-    const dx = e.clientX - (r.left + r.width/2), dy = e.clientY - (r.top + r.height/2);
-    if(Math.hypot(dx,dy) < 90) flee();
-  });
-}
-makeRunner($('no'), $('hint'));
-makeRunner($('no2'), $('hint2'));
-
-// --- falling flowers / hearts ---
-function rain(emojis, count){
-  for(let n=0;n<count;n++){
-    const s = document.createElement('div');
-    s.className = 'fall';
-    s.textContent = emojis[Math.floor(Math.random()*emojis.length)];
-    s.style.left = Math.random()*100 + 'vw';
-    s.style.fontSize = (20 + Math.random()*28) + 'px';
-    s.style.animationDuration = (3 + Math.random()*4) + 's';
-    s.style.animationDelay = (Math.random()*2) + 's';
-    document.body.appendChild(s);
-    setTimeout(()=>s.remove(), 9500);
-  }
-}
-
-// --- flow ---
-$('yes').addEventListener('click', () => {
-  $('no').classList.add('hidden');
-  $('ask').classList.add('hidden');
-  $('step2').classList.remove('hidden');
-  rain(['🌻','💛','✨'], 30);
-});
-$('yes2').addEventListener('click', () => {
-  $('no2').classList.add('hidden');
-  $('step2').classList.add('hidden');
-  $('letter').classList.remove('hidden');
-  document.body.style.overflow = 'auto';
-  rain(['🌻','💖','🌼','💍','✨'], 60);
-});
-</script>
-</body>
-</html>
+const $=i=>document.getElementById(i);
+function tabs(id,names,fn){names.forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{[...$(id).children].forEach(c=>c.setAttribute('aria-pressed',c===b));fn(n)};$(id).append(b);if(!i)b.click()})}
+const T={whoami:'Prashant Khanal\nSystem Administrator at AMNIL Technologies\nKathmandu, Nepal',focus:'Network security\nFirewall configuration\nSystem hardening\nInfrastructure management',certs:'ISO/IEC 42001:2023 Lead Auditor\nFortiGate 7.4 Operator\nCCNA course series',contact:'linkedin.com/in/prashant-khanal-668486301'};
+tabs('cmds',Object.keys(T),k=>$('out').textContent='$ '+k+'\n\n'+T[k]);
+const S={'Network security':['Firewall management','FortiGate','Routing and switching','Wireless networking','VLANs','VPN'],'Systems':['System administration','System monitoring','System hardening','IT asset management','Infrastructure management','Backup and recovery','Linux','Windows Server'],'Security operations':['SIEM tools','Threat management','Vulnerability assessment','Incident response','Log analysis'],'Governance':['ISO/IEC 27001 ISMS','ISO/IEC 42001 auditing','Risk assessment','Internal audit','Security policies','Business continuity']};
+tabs('stabs',Object.keys(S),k=>$('slist').innerHTML=S[k].map(s=>'<li>'+s+'</li>').join(''));
+const P={Plan:'Define scope and context, assess and treat risks, set objectives and write the Statement of Applicability.',Do:'Implement controls and policies, such as access control, asset inventory, hardening, backups and awareness training.',Check:'Monitor logs and metrics, run internal audits and hold management reviews.',Act:'Fix nonconformities at their root cause and keep improving the system.'};
+tabs('ptabs',Object.keys(P),k=>$('pbox').textContent=P[k]);
+const C=[['ISO/IEC 42001:2023 Lead Auditor','Mastermind','Aug 2026'],['CCNA: Enterprise Networking, Security, and Automation','Cisco','Dec 2024'],['CCNA: Switching, Routing, and Wireless Essentials','Cisco','Sep 2024'],['Cyber Threat Management','Cisco','Jul 2024'],['Introduction to Cybersecurity','Cisco','Jul 2024'],['FortiGate 7.4 Operator','Fortinet','Jul 2024'],['Certified Associate Cybersecurity','Fortinet','Jul 2024, expired Jul 2026'],['Certified Fundamentals Cybersecurity','Fortinet','Jul 2024, expired Jul 2026'],['Technical Introduction to Cybersecurity 1.0','Fortinet','Jul 2024'],['Introduction to the Threat Landscape 2.0','Fortinet','Jul 2024']];
+tabs('ctabs',['All','Cisco','Fortinet','Mastermind'],k=>$('clist').innerHTML=C.filter(c=>k=='All'||c[1]==k).map(c=>`<div class="cert"><span>${c[0]}</span><span>${c[1]}, ${c[2]}</span></div>`).join(''));
+</script><script>
+const c=document.getElementById('net'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let n=[];function size(){c.width=innerWidth;c.height=innerHeight;n=Array.from({length:Math.min(80,innerWidth/16|0)},()=>({x:Math.random()*c.width,y:Math.random()*c.height,a:Math.random()-.5,b:Math.random()-.5}))}
+function draw(){x.clearRect(0,0,c.width,c.height);x.fillStyle=x.strokeStyle=getComputedStyle(document.documentElement).getPropertyValue('--acc');
+n.forEach((p,i)=>{if(!still){p.x+=p.a*.5;p.y+=p.b*.5;if(p.x<0||p.x>c.width)p.a*=-1;if(p.y<0||p.y>c.height)p.b*=-1}
+x.globalAlpha=1;x.beginPath();x.arc(p.x,p.y,2,0,7);x.fill();
+n.slice(i+1).forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<130){x.globalAlpha=1-d/130;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}})});
+if(!still)requestAnimationFrame(draw)}
+addEventListener('resize',()=>{size();if(still)draw()});size();draw();
+</script></body></html>
